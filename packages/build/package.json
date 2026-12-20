@@ -23,7 +23,7 @@
     "vite": ">=5"
   },
   "devDependencies": {
-    "vite": "^7.0.0"
+    "vite": "^8.4.4"
   },
   "keywords": [
     "dsh",
