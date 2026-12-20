@@ -47,6 +47,6 @@
     "access": "public"
   },
   "devDependencies": {
-    "es-module-lexer": "^3.0.5"
+    "es-module-lexer": "^3.0.6"
   }
 }
